@@ -13,5 +13,17 @@
     </ion-toolbar>
   </ion-header>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
+  <ion-item>
+    <ion-input label="correo" [(ngModel)]="email"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input label="password" type="password" [(ngModel)]="password"></ion-input>
+  </ion-item>
+
+  <ion-button expand="full" (click)="login()"> Iniciar sesión</ion-button>
+
+  <ion-button expand="full" (click)="loginGoogle()" > Iniciar sesión con Google</ion-button>
+  <!-- <ion-button expand="full" (click)="register()"> Registrarse</ion-button> -->
+
 </ion-content>
